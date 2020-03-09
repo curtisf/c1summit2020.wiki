@@ -5,3 +5,4 @@
     * [Review Truncation](https://github.com/caf203/c1summit2020/wiki/ReviewTruncation)
     * [Tensorflow.js & React](https://github.com/caf203/c1summit2020/wiki/Tensorflow)
     * [Hooks](https://github.com/caf203/c1summit2020/wiki/Hooks)
+  * [Future](https://github.com/caf203/c1summit2020/wiki/Future)
