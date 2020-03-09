@@ -9,6 +9,8 @@ Look at the sidebar to see impediments faced, choices made, and components expla
 3. Your app should be able to plot merchants on a map
 4. Your app should be able to obtain user location via HTML5 Geolocation
 
+***
+
 1. [Go here](https://curtisf.dev) for the live build, and this is the code repo
 2. See [Explore](https://curtisf.dev/explore) and [Search](https://curtisf.dev/)
 3. [Explore](https://curtisf.dev/explore)
