@@ -2,7 +2,7 @@
   * [Installation](https://github.com/caf203/c1summit2020/wiki/Installation)
   * [Usage](https://github.com/caf203/c1summit2020/wiki/Usage)
   * [Impediments](https://github.com/caf203/c1summit2020/wiki/Impediments)
-    * [Example](https://github.com/caf203/c1summit2020/wiki/ExampleImpediment)
+    * [Review Truncation](https://github.com/caf203/c1summit2020/wiki/ReviewTruncation)
   * [Choices](https://github.com/caf203/c1summit2020/wiki/Usage)
   * [Components](https://github.com/caf203/c1summit2020/wiki/Usage)
   * [Future prospects](https://github.com/caf203/c1summit2020/wiki/Roadmap)
