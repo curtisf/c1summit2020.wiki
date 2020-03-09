@@ -28,26 +28,12 @@ yarn start
 
 Go to http://localhost:3000
 
-
-
-## Running the tests
-
-Explain how to run the automated tests for this system
-
-### Break down into end to end tests
-
-Explain what these tests test and why
-
-```
-Give an example
-```
-
 ### Styleguide
 
 ChowMapper follows the JavaScript standard [Standard](https://standardjs.com/)
 
 ```
-npm run-script test
+yarn run lint
 ```
 
 That's it!
@@ -63,3 +49,4 @@ That's it!
 * Yelp's Fusion API
 * Google Places API
 * Tensorflow.js
+* A dollop of creativity
