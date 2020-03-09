@@ -6,4 +6,5 @@
     * [Tensorflow.js & React](https://github.com/caf203/c1summit2020/wiki/Tensorflow)
   * [Choices](https://github.com/caf203/c1summit2020/wiki/Usage)
   * [Components](https://github.com/caf203/c1summit2020/wiki/Usage)
+    * [Explore](https://github.com/caf203/c1summit2020/wiki/Explore)
   * [Future prospects](https://github.com/caf203/c1summit2020/wiki/Roadmap)
